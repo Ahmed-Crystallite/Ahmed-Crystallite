@@ -24,11 +24,16 @@ def fetch_posts() -> list[str]:
         link = (item.findtext("link") or "").strip()
         if not title or not link.startswith("https://kodevane.com/"):
             continue
-        published = parsedate_to_datetime(item.findtext("pubDate"))
-        date = f"{published.day} {published:%b %Y}"
         # Square brackets would break the Markdown link text.
         title = title.replace("[", "(").replace("]", ")")
-        lines.append(f"- [{title}]({link}) ({date})")
+        line = f"- [{title}]({link})"
+        # pubDate is optional in RSS: list the post without a date rather than fail the run.
+        try:
+            published = parsedate_to_datetime(item.findtext("pubDate") or "")
+            line += f" ({published.day} {published:%b %Y})"
+        except (TypeError, ValueError):
+            pass
+        lines.append(line)
         if len(lines) == POST_COUNT:
             break
     return lines
