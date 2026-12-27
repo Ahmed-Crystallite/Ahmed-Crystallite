@@ -1,70 +1,58 @@
-<h1 align="center">Hi 👋, I'm Ahmed Raza</h1>
-<h3 align="center">I'm a passionate frontend engineer who builds robust and scalable solutions using JavaScript and its frameworks. I enjoy collaborating and learning new technologies.</h3>
+<a href="https://kodevane.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg"><img src="assets/hero-dark.svg" width="100%" alt="Ahmed Raza, founder and lead developer at Kodevane, Karachi. I build websites, SaaS products and AI agents that do real work, with a person approving the steps that matter."></picture></a>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ahmed-crystallite&color=blue&style=for-the-badge&label=PROFILE+VIEWS&base=5000" alt="Profile views" />
+<p align="center"><samp>
+  <a href="https://kodevane.com">kodevane.com</a> ·
+  <a href="https://kodevane.com/work">work</a> ·
+  <a href="https://kodevane.com/demos">demos</a> ·
+  <a href="https://kodevane.com/blog">blog</a> ·
+  <a href="https://linkedin.com/in/ahmed-raza-96027a250">linkedin</a> ·
+  <a href="https://x.com/Kodevane_">x</a> ·
+  <a href="mailto:hello@kodevane.com">email</a>
+</samp></p>
+
+I run [Kodevane](https://kodevane.com), a web development and AI automation studio in Karachi. I work in TypeScript end to end: Next.js and React on the web, React Native for mobile, Node and Postgres on the server. Lately most of my time goes into AI agents: voice receptionists that answer and book calls, WhatsApp chatbots, and browser agents for software that has no API.
+
+The agent at the top is how I like to build them: it does the repetitive work on its own and stops for a person before anything that matters goes out.
+
+### In 2027 I'm working on
+
+**AI agents that do real work**, each with a person approving the steps that matter.<br>
+**Our own products**: [Nodelane](https://kodevane.com/work), a project hub for agencies, and [Velamora](https://kodevane.com/work), a fashion store with its own iOS and Android app.<br>
+**Writing in public**: a new post on the [Kodevane blog](https://kodevane.com/blog) most days.
+
+### Things you can open and try
+
+<p>
+  <a href="https://github.com/Ahmed-Crystallite/kodevane-portal-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-portal-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-portal-light.svg"><img src="assets/card-portal-dark.svg" width="49%" alt="Portal Agent: a browser agent for a supplier portal with no API"></picture></a>
+  <a href="https://github.com/Ahmed-Crystallite/voice-interaction-app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-voice-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-voice-light.svg"><img src="assets/card-voice-dark.svg" width="49%" alt="Voice Interaction App: speak and get a spoken AI reply"></picture></a>
+</p>
+<p>
+  <a href="https://github.com/Ahmed-Crystallite/expo-ecommerce"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-expo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-expo-light.svg"><img src="assets/card-expo-dark.svg" width="49%" alt="Expo Ecommerce: mobile app, admin panel and API in one repo"></picture></a>
+  <a href="https://github.com/Ahmed-Crystallite/Communication-app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-chat-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-chat-light.svg"><img src="assets/card-chat-dark.svg" width="49%" alt="Communication App: real-time team chat"></picture></a>
+</p>
+<p>
+  <a href="https://github.com/Ahmed-Crystallite/Droply"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-droply-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-droply-light.svg"><img src="assets/card-droply-dark.svg" width="49%" alt="Droply: file storage and sharing"></picture></a>
+  <a href="https://github.com/Ahmed-Crystallite/macrolight-trading"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-macro-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-macro-light.svg"><img src="assets/card-macro-dark.svg" width="49%" alt="Macrolight Trading: options-trading dashboard front end"></picture></a>
 </p>
 
-<p align="center">
-  <a href="https://linkedin.com/in/ahmed-raza-96027a250">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:ahmedrza14@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://wa.me/923009280169">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
-  </a>
-</p>
+More client and product work is on [kodevane.com/work](https://kodevane.com/work).
 
----
+### What I build with
 
-## 👨‍💻 About Me
+<a href="https://kodevane.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg"><img src="assets/stack-dark.svg" width="100%" alt="Web: TypeScript, Next.js, React, Tailwind CSS. Mobile: React Native, Expo. Server and data: Node.js, PostgreSQL, MongoDB, Python. AI and automation: voice agents, WhatsApp bots, browser agents, n8n."></picture></a>
 
-- 🌱 I’m continuously studying **Front-End Engineering**
+### Latest from the blog
 
-- 👨‍💻 Check out my projects [here](http://dev-ar-portfolio.vercel.app/projects)
+<!-- blog:start -->
+- [Google search updates 2026–27: what each one means](https://kodevane.com/blog/google-search-updates) (27 Dec 2026)
+- [New US opt-out rules for business texts and AI calls](https://kodevane.com/blog/tcpa-opt-out-rules-texts-ai-calls) (26 Dec 2026)
+- [Google lets you switch off booking partners: what to do](https://kodevane.com/blog/google-business-profile-booking-partners) (25 Dec 2026)
+- [WhatsApp marketing is leaving the Cloud API: what to do](https://kodevane.com/blog/whatsapp-marketing-messages-api-change) (24 Dec 2026)
+- [Hit by Google's December spam update? What to check](https://kodevane.com/blog/google-december-spam-update-check) (23 Dec 2026)
+<!-- blog:end -->
 
-- 💬 Ask me about **Frontend, UI UX, Performance, Optimizations, and APIs**
+<sub>This list updates itself every morning from the blog's [RSS feed](https://kodevane.com/blog/rss.xml).</sub>
 
-- 📫 Reach me at [**Gmail**](mailto:ahmedrza14@gmail.com)
+<br>
 
-- 📄 Learn more about my experience: [My Resume](https://dev-ar-portfolio.vercel.app/ahmedraza.pdf)
-
----
-
-## 🛠️ Tech Toolbox
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,scss,js,ts,bootstrap,tailwind,nextjs,react,git,mongodb,shadcn" alt="My Tech Stack" />
-</p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ahmed-crystallite&theme=radical&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophy" />
-</p>
-<p align="center">
-  <a href="https://github.com/anuraghazra/github-readme-stats"><img src="https://github-readme-stats.vercel.app/api?username=ahmed-crystallite&count_private=true&show_icons=true&theme=radical" alt="GitHub Stats" /></a>
-  <a href="https://github.com/DenverCoder1/github-readme-streak-stats"><img src="https://github-readme-streak-stats.herokuapp.com/?user=ahmed-crystallite&count_private=true&theme=radical" alt="GitHub Streak" /></a>
-</p>
-
-
-## 📈 GitHub Contributions  
-
-<p align="center">
-  <a href="https://github.com/Ashutosh00710/github-readme-activity-graph">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=ahmed-crystallite&theme=github" alt="GitHub Activity Graph" />
-  </a>
-</p>
-
-
-
----
-
-## 📊 Language Stats  
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmed-crystallite&layout=compact&theme=github_dark&hide_border=true" width="48%" alt="Top Languages" />
-</p>
+<a href="https://calendly.com/kodevane/30min"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cta-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cta-light.svg"><img src="assets/cta-dark.svg" width="100%" alt="Got a process that eats your team's time? I'll build a free working demo on your own use case before you commit. Book a 30-minute call, or write to hello@kodevane.com."></picture></a>
